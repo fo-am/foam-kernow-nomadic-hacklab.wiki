@@ -12,7 +12,7 @@ These are the only place to get some parts, and are good for kits and tutorials.
 * [Adafruit](https://www.adafruit.com/) US based (NY) and the only place you can get some things.
 * [Seeed](https://www.seeedstudio.com/) China based, part of the Schenzen maker scene - loads of crazy stuff, we also get PCBs printed here.
 
-## General electonics component stores
+## General electronics component stores
 
 Cheaper and more range, sometimes too much range. You need to get good at using filters to find what you are after. Every component also comes with a datasheet PDF - these are important as they contain detailed info including dimensions.
 
