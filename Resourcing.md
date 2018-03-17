@@ -20,3 +20,21 @@ Cheaper and more range, sometimes too much range. You need to get good at using 
 * [RS Components](https://uk.rs-online.com/web/) - larger corporate one.
 * [Farnell](http://uk.farnell.com/) - the one we use mostly, cheapish.
 * [Digikey](https://www.digikey.co.uk/)
+
+## Inventory
+
+Stuff we have already
+
+* 7 sets of Pi breakout boards and servos
+* handful of arduinos
+* wearable computing bits (handful of lilypads and loads of related i/o and tons of conductive thread/fabric)
+* electroluminescent material
+* loads of jumper cables
+* resistors, capacitors
+* potentiometers
+* misc coloured LEDs
+* tilt switches (lilypad)
+* RGB LEDs (lilypad)
+* proximity sensors
+* heartrate sensors (lilypad)
+* conductive thread (lilypad)
