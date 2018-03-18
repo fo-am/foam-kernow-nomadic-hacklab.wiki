@@ -8,18 +8,7 @@ This is the simplest audio oscillator, (ab)using a digital chip (40106 hex inver
 
 ![](https://github.com/fo-am/bits-and-atoms-club/blob/master/analogue/circuits/osc.png)
 
-(circuit sim text)
-
-    $ 1 0.000005 10.20027730826997 50 5 43
-    r 160 240 304 240 0 1000
-    c 160 240 160 320 0 0.000009999999999999999 0.001
-    g 160 320 160 352 0
-    O 304 192 352 192 0
-    w 304 192 304 240 0
-    w 160 192 160 240 0
-    183 160 192 304 192 0 0.5 1.66 3.33
-    o 3 64 0 4098 5 0.1 0 1
-
+[Simulate this](http://www.falstad.com/circuit/circuitjs.html?cct=$+1+0.000005+10.20027730826997+50+5+43%0Ar+160+240+304+240+0+1000%0Ac+160+240+160+320+0+0.000009999999999999999+0.001%0Ag+160+320+160+352+0%0AO+304+192+352+192+0%0Aw+304+192+304+240+0%0Aw+160+192+160+240+0%0A183+160+192+304+192+0+0.5+1.66+3.33%0Ao+3+64+0+4098+5+0.1+0+1%0A)
 
 Low pass filter
 
