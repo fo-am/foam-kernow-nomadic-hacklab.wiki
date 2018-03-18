@@ -4,7 +4,7 @@ Circuit simulators are great for experimenting and testing concepts without actu
 
 ## Simplest oscillator
 
-This is the simplest audio oscillator, (ab)using a digital chip (40106 hex inverter) to provide a square wave output by feeding an inverter into itself causing it to switch itself on and off. The resistor and capacitor provide a delay, and can be tuned for different frequencies. Use a light dependant resistor to make a light synth! Using the 40106, you can build 6 oscillators.
+This is the simplest audio oscillator, (ab)using a digital chip (40106 hex inverter) to provide a square wave output by feeding an inverter into itself causing it to switch itself on and off. The resistor and capacitor provide a delay, and can be tuned for different frequencies. Use a light dependant resistor to make a light synth! Using the 40106, you can build 6 oscillators from one chip.
 
 ![](https://github.com/fo-am/bits-and-atoms-club/blob/master/analogue/circuits/osc.png)
 
