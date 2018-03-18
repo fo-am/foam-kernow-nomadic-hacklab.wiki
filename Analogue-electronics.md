@@ -1,6 +1,6 @@
-Circuit simulators are great for experimenting and testing concepts without actually building circuits:
+Sometimes using a microcontroller is overkill - you can do a lot with a handful of basic components. Analogue circuits like these can be used for creating sound, controlling motors and sequencing lights without any programming required.
 
-[Browser based circuit simulator](http://www.falstad.com/circuit/)
+You can tweak these circuits using the browser based simulator in the links.
 
 ## Simplest oscillator
 
