@@ -2,8 +2,13 @@ Circuit simulators are great for experimenting and testing concepts without actu
 
 [Browser based circuit simulator](http://www.falstad.com/circuit/)
 
-Simplest oscillator
+## Simplest oscillator
 
+This is the simplest audio oscillator, (ab)using a digital chip (40106 hex inverter) to provide a square wave output by feeding an inverter into itself causing it to switch itself on and off. The resistor and capacitor provide a delay, and can be tuned for different frequencies. Use a light dependant resistor to make a light synth! Using the 40106, you can build 6 oscillators.
+
+![](https://github.com/fo-am/bits-and-atoms-club/blob/master/analogue/circuits/osc.png)
+
+(circuit sim text)
 
     $ 1 0.000005 10.20027730826997 50 5 43
     r 160 240 304 240 0 1000
