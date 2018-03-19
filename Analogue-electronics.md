@@ -22,7 +22,11 @@ Square waves can become boring, so to convert them into triangle waves we can re
 
 [Simulate this](http://www.falstad.com/circuit/circuitjs.html?cct=$+1+0.000005+10.20027730826997+50+5+43%0Ar+144+224+224+224+0+1000%0Ac+224+224+224+336+0+0.000009999999999999999+0.001%0AR+144+224+96+224+0+2+40+5+0+0+0.5%0Ag+224+336+224+368+0%0Aw+224+224+368+224+0%0AO+368+224+416+224+0%0Ao+2+64+0+4098+5+0.025+0+2+2+3%0Ao+5+64+0+4098+5+0.1+1+1%0A)
 
-High pass filter
+## High pass filter
+
+A high pass filter removes the low frequencies from a signal and allows the high frequencies (the sudden changes) to pass, when given a squarewave input it results in a different wave form like this:
+
+![](https://github.com/fo-am/bits-and-atoms-club/blob/master/analogue/circuits/highpass.png)
 
     $ 1 0.000005 10.20027730826997 50 5 43
     r 224 336 224 224 0 1000
