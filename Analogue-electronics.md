@@ -1,5 +1,6 @@
 ![](https://github.com/fo-am/bits-and-atoms-club/blob/master/analogue/beam/BEAMbot_067.jpg)
-Analogue BEAM robot [more pics here](http://www.m27.com/projects/beam/)
+
+Analogue BEAM robot that moves around by harvesting solar power [more pics here](http://www.m27.com/projects/beam/)
 
 Sometimes using a microcontroller is overkill - you can do a lot with a handful of basic components. Analogue circuits like these can be used for creating sound, controlling motors and sequencing lights without any programming required.
 
