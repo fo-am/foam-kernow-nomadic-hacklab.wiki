@@ -5,6 +5,7 @@ Departments:
 * [[Resourcing]] (where to get hold of components)
 * [[Artistic references]]
 * [[Lighting ideas]]
+* [[Sensors]]
 * [[Arduino]]
 * [[Raspberry Pi]]
 * [[Analogue electronics]]
