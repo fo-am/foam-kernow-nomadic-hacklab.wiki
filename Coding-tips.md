@@ -2,7 +2,7 @@ Firstly:
 
 - Everyone learns programming by messing around with example code.
 - Everyone fixes code by googling error messages and reading stack overflow answers.
-- Nobody (except [some livecoders](http://davesblog.fo.am/2012/11/mexican-livecoding-style/)) starts completely from scratch, it's good to stand on other people's shoulders.
+- Nobody (except [some livecoders](http://davesblog.fo.am/2012/11/mexican-livecoding-style/)) start completely from scratch, it's good to stand on other people's shoulders.
 - Nobody really knows what their code will do until they run it (hence so many software updates).
 
 Good practice:
