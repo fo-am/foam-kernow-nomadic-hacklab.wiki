@@ -2,11 +2,11 @@ Where to get stuff
 
 ## Recycling
 
-Always should be the first option - take advantage of e-waste! Any old equipment can be pulled apart but avoid TV's and mains power adaptors as they can hold a hefty charge when turned off. Good sources can be crappy toys in second hand shops - great for motors, gears, sound making circuits and speakers.
+Always should be the first option - take advantage of e-waste! **Avoid TVs and mains power adaptors as they can hold a hefty charge even when turned off for some time**. Good sources can be crappy battery powered toys in second hand shops - great for motors, gears, sound making circuits and speakers. See also [circuit bending](http://www.anti-theory.com/soundart/circuitbend/cb01.html)
 
 ## Fancy Maker type stores
 
-These are the only place to get some parts, and are good for kits and tutorials. They are also great for browsing and getting inspiration - then searching for things in cheaper stores. 
+These are the only place you can get some parts, and are good for kits and tutorials too. They are also great for browsing and getting inspiration - then searching for things in cheaper stores. 
 
 * [Pimoroni](https://shop.pimoroni.com/) is UK based and nice people.
 * [Adafruit](https://www.adafruit.com/) US based (NY) and the only place you can get some things.
