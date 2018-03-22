@@ -30,7 +30,7 @@ A high pass filter removes the low frequencies from a signal and allows the high
 
 ## Resonant low pass filter
 
-Getting into acid techno sounds and more complex filtering - this uses an "op amp", a chip originally used to build analogue computers, rare to find circuits that don't use them. If you like this sort of thing, you can find more DIY synth building explanations [on this YouTube channel](https://www.youtube.com/channel/UC0Hu_QzAeI-gEg1s0pCeV4w/videos).
+Getting into acid techno sounds and more complex filtering - this uses an "op amp", a chip originally used to build analogue computers, and really common now for this sort of thing. If you like this sort of thing, you can find more DIY synth building explanations [on e.g. this YouTube channel](https://www.youtube.com/channel/UC0Hu_QzAeI-gEg1s0pCeV4w/videos).
 
 ![](https://github.com/fo-am/bits-and-atoms-club/blob/master/analogue/circuits/resonantfilter.png)
 
