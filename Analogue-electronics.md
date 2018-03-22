@@ -1,7 +1,3 @@
-![](https://github.com/fo-am/bits-and-atoms-club/blob/master/analogue/beam/BEAMbot_067.jpg)
-
-Analogue BEAM robot that moves around by harvesting solar power [more pics here](http://www.m27.com/projects/beam/)
-
 Sometimes using a microcontroller is overkill - you can do a lot with a handful of basic components. Analogue circuits like these can be used for creating sound, controlling motors and sequencing lights without any programming required.
 
 You can tweak these circuits using the browser based simulator in the links.
@@ -32,6 +28,14 @@ A high pass filter removes the low frequencies from a signal and allows the high
 
 [Simulate this](http://www.falstad.com/circuit/circuitjs.html?cct=$+1+0.000005+10.20027730826997+50+5+43%0Ar+224+336+224+224+0+1000%0Ac+224+224+144+224+0+0.000002+-2.802210958536943%0AR+144+224+96+224+0+2+40+5+0+0+0.5%0Ag+224+336+224+368+0%0Aw+224+224+368+224+0%0AO+368+224+416+224+0%0Ao+2+64+0+4098+5+0.025+0+2+2+3%0Ao+5+64+0+4098+10+0.1+1+1%0A)
 
+More DIY synth building explanations [on this YouTube channel](https://www.youtube.com/channel/UC0Hu_QzAeI-gEg1s0pCeV4w/videos).
 
+## BEAM robotics
 
-BEAM robotics
+> a style of robotics that primarily uses simple analogue circuits, such as comparators, instead of a microprocessor in order to produce an unusually simple design. While not as flexible as microprocessor based robotics, BEAM robotics can be robust and efficient in performing the task for which it was designed. BEAM robots may use a set of the analog circuits, mimicking biological neurons, to facilitate the robot's response to its working environment.
+
+![](https://github.com/fo-am/bits-and-atoms-club/blob/master/analogue/beam/BEAMbot_067.jpg)
+
+Analogue BEAM robot that moves around by harvesting solar power [more pics here](http://www.m27.com/projects/beam/)
+
+[More here](http://solarbotics.net/)
