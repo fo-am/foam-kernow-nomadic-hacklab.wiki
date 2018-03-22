@@ -23,7 +23,6 @@ All these vary resistance across two pins - use with analogue inputs to read em.
 * Photo-diode (kinda the reverse of an LED)
 * Thermistor 
 * Stretch sensor
-* Galvanic skin response (GSR) - like lie detectors in the movies and the CIA
 
 ## Complex sensors
 
@@ -35,3 +34,4 @@ These require serial communication and contain their own processors - not super 
 * GPS
 * Realtime clock - uses a battery to keep the time when the device is powered down.
 * Heardrate monitor
+* Galvanic skin response (GSR) - like lie detectors in the movies and the CIA
