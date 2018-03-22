@@ -28,7 +28,13 @@ A high pass filter removes the low frequencies from a signal and allows the high
 
 [Simulate this](http://www.falstad.com/circuit/circuitjs.html?cct=$+1+0.000005+10.20027730826997+50+5+43%0Ar+224+336+224+224+0+1000%0Ac+224+224+144+224+0+0.000002+-2.802210958536943%0AR+144+224+96+224+0+2+40+5+0+0+0.5%0Ag+224+336+224+368+0%0Aw+224+224+368+224+0%0AO+368+224+416+224+0%0Ao+2+64+0+4098+5+0.025+0+2+2+3%0Ao+5+64+0+4098+10+0.1+1+1%0A)
 
-More DIY synth building explanations [on this YouTube channel](https://www.youtube.com/channel/UC0Hu_QzAeI-gEg1s0pCeV4w/videos).
+## Resonant low pass filter
+
+Getting into acid techno sounds and more complex filtering - this uses an "op amp", a chip originally used to build analogue computers, rare to find circuits that don't use them. If you like this sort of thing, you can find more DIY synth building explanations [on this YouTube channel](https://www.youtube.com/channel/UC0Hu_QzAeI-gEg1s0pCeV4w/videos).
+
+![](https://github.com/fo-am/bits-and-atoms-club/blob/master/analogue/circuits/resonantfilter.png)
+
+[Simulate this](http://www.falstad.com/circuit/circuitjs.html?cct=$+1+0.000005+15.472767971186109+50+5+50%0AR+112+192+64+192+0+2+40+5+0+0+0.5%0Aa+256+176+368+176+0+15+-15+1000000+3.8727777493064526+3.872855011222551%0Aw+368+176+448+176+0%0Aw+256+96+256+160+0%0Ar+176+192+256+192+0+500%0Ac+176+192+176+240+0+0.0000010000000000000002+-5.813152528468354%0Ar+112+192+176+192+0+1000%0Aw+176+240+176+304+0%0Aw+176+304+368+304+0%0Aw+368+304+368+176+0%0Aw+368+176+368+96+0%0Ar+256+96+176+96+0+1000%0Ag+176+96+176+128+0%0A174+256+96+352+80+0+1000+0.005+Resonance+control%0Aw+368+96+352+96+0%0Aw+256+96+256+64+0%0Aw+256+64+304+64+0%0Aw+304+64+304+80+0%0Ac+256+192+256+240+0+7e-7+3.872855011222551%0Ag+256+240+256+272+0%0Ao+0+64+0+4099+10+0.025+0+2+0+3%0Ao+2+64+0+4099+20+0.00009765625+1+2+2+3%0A)
 
 ## BEAM robotics
 
