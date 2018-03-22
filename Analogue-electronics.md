@@ -1,6 +1,6 @@
-Sometimes using a microcontroller is overkill - you can do a lot with a handful of basic components. Analogue circuits like these can be used for creating sound, controlling motors and sequencing lights without any programming required.
+Sometimes using a microcontroller is overkill - you can do a lot with a handful of simple components. Analogue circuits like these can be used for creating sound, controlling motors and sequencing lights without any programming required. A lot of the time you can "tune" them to do what you need, simply by trying out different value components until you get the required result.
 
-You can tweak these circuits using the browser based simulator in the links.
+I've added links to an online circuit simulator for each of these so you can tweak them a bit without needing to build anything.
 
 ## Simplest oscillator
 
