@@ -1,4 +1,4 @@
-Stuff to kit out an electronics lab for drop-in style workshops at Eden Project (based on the list used for Falmouth University). We would be able to use these to prepare a set of contained activities for visitors to follow in order to carry out experiments based on kits and instructions such as (v rough ideas):
+Stuff to kit out an electronics lab for drop-in style workshops at Eden Project (based on the list provided for Falmouth University). We would be able to use these to prepare a set of contained activities for visitors to follow in order to carry out experiments based on kits and instructions such as (v rough ideas):
 
 * Build a wearable environmental sensing robot badge which can tell which ecosystem in the domes it's in.
 * Make a musical instrument based on how a plant experiences the world around it.
