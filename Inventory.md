@@ -3,13 +3,13 @@ Stuff to kit out an electronics lab for drop-in style workshops at Eden Project 
 * Build an environmental sensing robot which can tell which ecosystem in the domes it's in.
 * Make music from how a plant experiences the world around it.
 * Provide algae with their own twitter feed.
-* Tree controlled robot - using strain gauges to sense branch movement in the wind.
-* Solar powered insectoid lifeforms that search out their own power source.
+* Tree controlled robotics - using strain gauges to sense branch movement in the wind.
+* Solar powered insectoid lifeforms that search out their own power source (and you can't turn off!).
 * Citizen science experiments to sense and collect information (air quality, garden data ...) you can take home.
 
 ## Infrastructure
 
-For accessible Raspberry Pi based [tanglebots style](https://fo.am/tanglebots) Scratch programming. Advantages of this over Arduino is that it is self contained, no need for laptops etc. Also the Pi can be used as a power supply for analogue electronics or other activities.
+For accessible Raspberry Pi based [tanglebots style](https://fo.am/tanglebots) Scratch programming. Advantages of this over Arduino is that it is self contained, so no need for laptops etc or text based programming. Also the Pi can be used as a power supply for analogue electronics or other activities.
 
 Per family group or individual: 
 
@@ -61,3 +61,4 @@ For making more permanent prototypes:
 * Set of non adjustable cheap irons for participant use with supervision.
 * Surface mount soldering ability (heat gun, oven, ...)
 * Oscilloscopes
+* [Makey Makeys](https://www.amazon.co.uk/Makey-WIG-11511-Standard-Kit/dp/B00YOKOSKU/ref=redir_mobile_desktop?_encoding=UTF8&dpID=516E4f0uP2L&dpPl=1&keywords=makey-makey&pi=AC_SX236_SY340_QL65&qid=1520927490&ref=plSrch&ref_=mp_s_a_1_2&sr=8-2)
