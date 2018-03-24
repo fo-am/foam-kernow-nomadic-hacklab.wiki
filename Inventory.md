@@ -1,11 +1,11 @@
 Stuff to kit out an electronics lab for drop-in style workshops at Eden Project (based on the list used for Falmouth University). We would be able to use these to prepare a set of contained activities for visitors to follow in order to carry out experiments based on kits and instructions such as (v rough ideas):
 
 * Build a wearable environmental sensing robot badge which can tell which ecosystem in the domes it's in.
-* Make music from how a plant experiences the world around it.
+* Make a musical instrument based on how a plant experiences the world around it.
 * Provide algae with their own twitter feed.
 * Tree controlled robotics - using strain gauges to sense branch movement in the wind.
 * Solar powered insectoid lifeforms that search out their own power source (and you can't turn off!).
-* Citizen science experiments to sense and collect information (air quality, garden data ...) you can take home.
+* Citizen science experiments to build yourself that collect information (air quality etc) you can take home and put in your garden.
 
 ## Infrastructure
 
