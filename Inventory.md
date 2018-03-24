@@ -28,7 +28,7 @@ Per family group or individual:
 * 2 Rechargeable USB batteries for taking everything outside
 * Solar charger for batteries
 
-For more advanced groups an Arduino setup can be used, requires teaching/experience of C++ and a computer to upload code to the Arduino:
+For more advanced groups an Arduino setup can be used, requires teaching/experience of C++ and a computer to upload code to the Arduino, advantages are that it is more suitable for long running/remote applications and integration with a lot of existing hardware.
 
 * Linux laptop with Arduino software installed and web access
 * Arduino Uno (Lilypad for wearable type uses - and a lot of [this type of thing](https://www.adafruit.com/category/65))
@@ -48,6 +48,7 @@ For more advanced groups an Arduino setup can be used, requires teaching/experie
 * Motors and actuators: Small dc motors, Servo motor, small 5v Solenoids
 * Small 5v water pumps and solenoid valves for watering things automatically
 * Mechanics to build things from (recommend wood, paper or recycled e-waste over lego or aluminium)
+* Magnets for activating reed switches or hall effect sensors
 
 For making more permanent prototypes:
 
