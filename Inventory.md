@@ -1,9 +1,11 @@
-Stuff to kit out an electronics lab for Eden Project
+Stuff to kit out an electronics lab for Eden Project, based on infrastructure to run drop-in workshops and consumables.
 
 ## Infrastructure
 
-* Adjustable power supply - e.g. Tenma 72-10480
-* Soldering station (either one with adjustable temperature or many cheaper irons depending on workshop participant age/type)
+* Adjustable power supplies - e.g. Tenma 72-10480
+* One soldering station - with adjustable temperature for supervised use.
+or
+* Set of non adjustable cheap irons for participant use with supervision.
 * Breadboards
 
 ## Consumables
