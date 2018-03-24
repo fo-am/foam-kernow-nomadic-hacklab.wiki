@@ -1,8 +1,11 @@
 Stuff to kit out an electronics lab for drop-in style workshops at Eden Project (based on the list used for Falmouth University). We would be able to use these to prepare a set of contained activities for visitors to follow in order to carry out experiments based on kits and instructions such as (v rough ideas):
 
-* Build an environmental sensing robot to compare and contrast different ecosystems in the domes.
+* Build an environmental sensing robot which can tell which ecosystem in the domes it's in.
 * Make music from how a plant experiences the world around it.
 * Provide algae with their own twitter feed.
+* Tree controlled robot - using strain gauges to sense branch movement in the wind.
+* Solar powered insectoid lifeforms that search out their own power source.
+* Citizen science experiments to sense and collect information (air quality, garden data ...) you can take home.
 
 ## Infrastructure
 
@@ -30,19 +33,26 @@ For more advanced groups an Arduino setup can be used, requires teaching/experie
 * Linux laptop with Arduino software installed and web access
 * Arduino Uno (Lilypad for wearable type uses)
 * USB cables (generally come with arduino)
-* Motor driver arduino shield
-* Sensor arduino shield
 * Ethernet shield (for recording sensor data to sdcard as well as internet access)
+* Motor driver arduino shield for actuators
+* Sensor arduino shield 
 * Large breadboard
 * Rechargeable USB battery/Solar charger
 
 ## Consumables
 
-* Solder
 * Jumper wires (lots of 3 types: plug-plug, socket-socket and socket-plug)
-* Misc input sensors and switches (reed switch, micro switch, LDR)
-* Output (small motor, solenoid, bright 5V LEDs)
-* Mechanics
+* Tons of different single coloured LEDS, also some RGB LEDs
+* Misc components - resistor pack (loads), capacitors (plenty), diodes (few), transistors (few), logic ICs (few).
+* Input sensors and switches - see [[Sensors]]
+* Motors and actuators: Small dc motors, Servo motor, small 5v Solenoids
+* Small 5v water pumps and solenoid valves for watering things automatically
+* Mechanics to build things from (recommend wood, paper or recycled e-waste over lego or aluminium)
+
+For making more permanent prototypes:
+
+* Solder/irons (see below)
+* Strip board or [arduino shield](https://store.arduino.cc/arduino-mega-proto-shield-rev3-pcb)/[pi hat](https://www.adafruit.com/product/2314) proto pcbs 
 
 ## Nice to have/esoteric/expensive
 
