@@ -6,7 +6,7 @@ Stuff to kit out an electronics lab for drop-in style workshops at Eden Project 
 
 ## Infrastructure
 
-For accessible Raspberry Pi based [tanglebots](https://fo.am/tanglebots style) Scratch programming. Advantages of this over Arduino is that it is self contained, no need for laptops etc. Also the Pi can be used as a power supply for analogue electronics or other activities.
+For accessible Raspberry Pi based [tanglebots style](https://fo.am/tanglebots) Scratch programming. Advantages of this over Arduino is that it is self contained, no need for laptops etc. Also the Pi can be used as a power supply for analogue electronics or other activities.
 
 Per family group or individual: 
 
