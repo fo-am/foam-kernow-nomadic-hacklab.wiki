@@ -52,6 +52,7 @@ For more advanced groups an Arduino setup can be used, requires teaching/experie
 ## Consumables
 
 * Jumper wires (lots of 3 types: plug-plug, socket-socket and socket-plug)
+* Crocodile clip connectors (various colours)
 * Tons of different single coloured LEDS, also some RGB LEDs
 * Misc components - resistor pack (loads), capacitors (plenty), diodes (few), transistors (few), logic ICs (few).
 * Input sensors and switches - see [[Sensors]]
