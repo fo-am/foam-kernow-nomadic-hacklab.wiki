@@ -41,10 +41,13 @@ For more advanced groups an Arduino setup can be used, requires teaching/experie
 
 ## Tools
 
+* Digital multimeter
+* Screwdrivers
 * Wire cutters
 * Needle nose pliers
 * Wire stripper
 * Insulation tape
+* 'Helping hands' with magnifying glass
 
 ## Consumables
 
@@ -56,6 +59,8 @@ For more advanced groups an Arduino setup can be used, requires teaching/experie
 * Small 5v water pumps and solenoid valves for watering things automatically
 * Mechanics to build things from (recommend wood, paper or recycled e-waste over lego or aluminium)
 * Magnets for activating reed switches or hall effect sensors
+* Reel of ribbon cable
+* Reels of single core and multi-stranded wire (or just recycle old e.g. ethernet cable)
 
 For making more permanent prototypes:
 
@@ -67,6 +72,7 @@ For making more permanent prototypes:
 * Adjustable bench power supplies - e.g. Tenma 72-10480
 * Soldering station - with adjustable temperature for supervised use.
 * Set of non adjustable cheap irons for participant use with supervision.
+* Solder sucker pump or absorbent braid
 * Surface mount soldering ability (heat gun, oven, ...)
 * Oscilloscopes
 * [Makey Makeys](https://www.amazon.co.uk/Makey-WIG-11511-Standard-Kit/dp/B00YOKOSKU/ref=redir_mobile_desktop?_encoding=UTF8&dpID=516E4f0uP2L&dpPl=1&keywords=makey-makey&pi=AC_SX236_SY340_QL65&qid=1520927490&ref=plSrch&ref_=mp_s_a_1_2&sr=8-2)
