@@ -39,6 +39,13 @@ For more advanced groups an Arduino setup can be used, requires teaching/experie
 * Large breadboard
 * Rechargeable USB battery/Solar charger
 
+## Tools
+
+* Wire cutters
+* Needle nose pliers
+* Wire stripper
+* Insulation tape
+
 ## Consumables
 
 * Jumper wires (lots of 3 types: plug-plug, socket-socket and socket-plug)
@@ -63,3 +70,4 @@ For making more permanent prototypes:
 * Surface mount soldering ability (heat gun, oven, ...)
 * Oscilloscopes
 * [Makey Makeys](https://www.amazon.co.uk/Makey-WIG-11511-Standard-Kit/dp/B00YOKOSKU/ref=redir_mobile_desktop?_encoding=UTF8&dpID=516E4f0uP2L&dpPl=1&keywords=makey-makey&pi=AC_SX236_SY340_QL65&qid=1520927490&ref=plSrch&ref_=mp_s_a_1_2&sr=8-2)
+* Crimper tool and sockets/pins and shells for DuPont/Mini-PV system
