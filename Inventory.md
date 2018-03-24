@@ -1,6 +1,6 @@
 Stuff to kit out an electronics lab for drop-in style workshops at Eden Project (based on the list used for Falmouth University). We would be able to use these to prepare a set of contained activities for visitors to follow in order to carry out experiments based on kits and instructions such as (v rough ideas):
 
-* Build an environmental sensing robot which can tell which ecosystem in the domes it's in.
+* Build a wearable environmental sensing robot badge which can tell which ecosystem in the domes it's in.
 * Make music from how a plant experiences the world around it.
 * Provide algae with their own twitter feed.
 * Tree controlled robotics - using strain gauges to sense branch movement in the wind.
@@ -31,7 +31,7 @@ Per family group or individual:
 For more advanced groups an Arduino setup can be used, requires teaching/experience of C++ and a computer to upload code to the Arduino:
 
 * Linux laptop with Arduino software installed and web access
-* Arduino Uno (Lilypad for wearable type uses)
+* Arduino Uno (Lilypad for wearable type uses - and a lot of [this type of thing](https://www.adafruit.com/category/65))
 * USB cables (generally come with arduino)
 * Ethernet shield (for recording sensor data to sdcard as well as internet access)
 * Motor driver arduino shield for actuators
