@@ -56,6 +56,7 @@ For more advanced groups an Arduino setup can be used, requires teaching/experie
 * Tons of different single coloured LEDS, also some RGB LEDs
 * Misc components - resistor pack (loads), capacitors (plenty), diodes (few), transistors (few), logic ICs (few).
 * Input sensors and switches - see [[Sensors]]
+* Piezo transducers as use as small speakers or contact microphone and debugging digital transmissions.
 * Motors and actuators: Small dc motors, Servo motor, small 5v Solenoids
 * Small 5v water pumps and solenoid valves for watering things automatically
 * Mechanics to build things from (recommend wood, paper or recycled e-waste over lego or aluminium)
