@@ -1,6 +1,7 @@
 [Pure Data](https://puredata.info/) is a system for plugging together sound, midi, visuals and random data. It's visually programmed, open source and used a lot for art installations and performances.
 
-[Video tutorial](https://www.youtube.com/watch?v=FkmMzqohsDo)
+* [Video tutorial](https://www.youtube.com/watch?v=FkmMzqohsDo)
+* [Programming Electronic Music in Pd](http://www.pd-tutorial.com/)
 
 ![](https://github.com/fo-am/bits-and-atoms-club/blob/master/puredata/shot.png)
 
