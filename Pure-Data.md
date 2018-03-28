@@ -1,4 +1,4 @@
-[Pure Data](https://puredata.info/) is a system for plugging together sound, midi, visuals and random data. It's visually programmed and used a lot, particularly for art installations.
+[Pure Data](https://puredata.info/) is a system for plugging together sound, midi, visuals and random data. It's visually programmed, open source and used a lot for art installations and performances.
 
 [Video tutorial](https://www.youtube.com/watch?v=FkmMzqohsDo)
 
