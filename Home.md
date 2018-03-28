@@ -11,3 +11,4 @@ Departments:
 * [[Raspberry Pi]]
 * [[Analogue electronics]]
 * [[Coding tips]]
+* [[Pure Data]]
