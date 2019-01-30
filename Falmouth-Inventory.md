@@ -9,7 +9,7 @@ Almost have enough base bits for 5 kits, probably need 8 for first workshop thou
 * 5/8 Screen frames
 * 5/8 Long ribbon connectors
 * 5/8 Explorer hats
-* 7/16 Power (micro usb) - need to power screens to leave enough for motors etc
+* 7/16 Power (micro usb) - need to power both screens+pis to leave enough juice for motors etc
 * 6/8 keyboards
 * 9/8 Mice
 * 2/8 Micro sdcards
@@ -25,7 +25,7 @@ We'll also need some cheap parts to use per set:
 * Various misc LEDs each (pre-soldered with resistors?)
 * Jumper wires
 
-# Misc things in the box
+# Misc things to add to the mix
 
 * 6 Arduino Unos
 * 7ish Lilypads 
