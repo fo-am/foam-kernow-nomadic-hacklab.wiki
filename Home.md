@@ -1,14 +1,5 @@
-Welcome to the bits-and-atoms-club wiki!
+# Welcome to the FoAM Kernow Nomadic Hacklab
 
-Departments:
+This is the information dumping area and an archive of experiments.
 
-* [[Resourcing]] (where to get hold of components)
-* [[Inventory]] (what to get to stock up a lab)
-* [[Artistic references]]
-* [[Lighting ideas]]
-* [[Sensors]]
-* [[Arduino]]
-* [[Raspberry Pi]]
-* [[Analogue electronics]]
-* [[Coding tips]]
-* [[Pure Data]]
+See the pages listed on the right ->
