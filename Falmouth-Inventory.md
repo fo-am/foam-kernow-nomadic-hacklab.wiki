@@ -15,12 +15,27 @@ Need based on 8 kits for a workshop
 
 Misc things
 
+* 6 Arduino Unos
+* 7ish Lilypads 
 * 5 Large breadboards
-* 5 DC motors
-* 8 micro servos
-* 6 Arduino Uno
 * 2 HDMI monitor adaptors (DVI?)
 * 3 Extension cables (enough for 6 Pi/Screens)
 * Some jumper wires, need a lot more
-* 
- 
+* Conductive thread 
+* Various lilypad power parts
+
+Actuators
+
+* 5 DC motors
+* 8 micro servos
+* ~5 Lilypad rgb LED
+* 16+ Lilypad tiny LEDs
+
+Sensors
+
+* 1 stretch sensor
+* 1 accelerometer
+* 2 Conductive braid potentiometers 
+* 1 Lilypad accelerometer
+* 3 Lilypad tilt switches
+* Various Lilypad buttons
