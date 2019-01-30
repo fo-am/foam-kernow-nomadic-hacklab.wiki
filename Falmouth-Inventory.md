@@ -1,7 +1,8 @@
 # Raspberry Pi Kits
 
+Almost have enough base bits for 5 kits, probably need 8 for first workshop though.
+
 [have/need]
-Need based on 8 kits for a workshop
 
 * 10/8 Raspberry Pi boards
 * 5/8 Official Pi screens
@@ -13,7 +14,18 @@ Need based on 8 kits for a workshop
 * 9/8 Mice
 * 2/8 Micro sdcards
 
-Misc things
+We'll also need some cheap parts to use per set:
+
+* 8/8 PCB button switches soldered with jumpers
+* 0/8 Reed switches + magnets
+* 8/8 Light dependant resistors
+* 8/8 Micro servos
+* 5/8 DC motors
+* 0/8 sets of crocodile clips
+* Various misc LEDs each (pre-soldered with resistors?)
+* Jumper wires
+
+# Misc things in the box
 
 * 6 Arduino Unos
 * 7ish Lilypads 
@@ -23,6 +35,7 @@ Misc things
 * Some jumper wires, need a lot more
 * Conductive thread 
 * Various lilypad power parts
+* Bag of PCB touch switches
 
 Actuators
 
