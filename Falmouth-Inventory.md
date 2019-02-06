@@ -21,6 +21,7 @@ We'll also need some cheap parts to use per set:
 * 8/8 Light dependant resistors
 * 8/8 Micro servos
 * 5/8 DC motors
+* 0/8 5V solenoids
 * 0/8 sets of crocodile clips
 * Various misc LEDs each (pre-soldered with resistors?)
 * Jumper wires
