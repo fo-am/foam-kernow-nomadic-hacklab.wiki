@@ -1,4 +1,4 @@
-Workshop materials and plans based on Raspberry Pi, Explorer Hat and Scratch (v1).
+Workshop materials and plans based on Raspberry Pi, Explorer Hat and Scratch (v1). Designed to very quickly get up and running, prototyping with code and electronics, getting an understanding of electronic components and what they do and trying out lots of ideas. Best if combined with e-waste toys to dismantle as an additional raw material.
 
 Example outcomes:
 
