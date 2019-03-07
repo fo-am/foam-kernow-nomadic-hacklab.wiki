@@ -1,5 +1,12 @@
 Workshop materials and plans based on Raspberry Pi, Explorer Hat and Scratch (v1).
 
+## Structure
+
+* Talk about foam and viruscraft exhibit demo
+* Building the Pi (we start with them in pieces to encourage that they can do it themselves after)
+* Quick run through of all the electronic components
+* Working in small grounds 2-3 they go through the worksheets, and expand as required.
+
 ## Material
 
 8 Boxes containing the following:
@@ -14,6 +21,7 @@ Workshop materials and plans based on Raspberry Pi, Explorer Hat and Scratch (v1
 * Mouse
 * Pack of components
 * Instructions with example scratch code and breadboard layouts.
+* Small powered speaker (supplied by foam - need to get some)
 
 Component pack contains:
 * 2 PCB buttons
@@ -26,7 +34,7 @@ Component pack contains:
 * 1 Tilt switch
 * 2 Reed switches
 * 2 Magnets
-* 1 Resistive touch sensor
+* 1 Resistive touch sensor (supplied by foam - need to get some)
 * 1 photointerruptor sensor
 * 4 short pin-pin jumper cables
 * Pack of 10 crocodile cables
