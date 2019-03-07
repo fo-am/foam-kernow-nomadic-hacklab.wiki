@@ -2,9 +2,10 @@ Workshop materials and plans based on Raspberry Pi, Explorer Hat and Scratch (v1
 
 Example outcomes:
 
-* Touch pressure musical instruments
-* Toy truck that lit LEDs when it tilted a sensor in the back
-* Lots of LED sequencing - using keyboard input from the Pi as well as switches
+* Touch pressure musical instruments.
+* Toy truck that lit LEDs when it tilted a sensor in the back.
+* Lots of LED sequencing - using keyboard input from the Pi as well as switches.
+* Controlling motors with light as proximity detection.
 
 ## Structure
 
