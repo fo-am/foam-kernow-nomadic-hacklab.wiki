@@ -7,6 +7,13 @@ Workshop materials and plans based on Raspberry Pi, Explorer Hat and Scratch (v1
 * Quick run through of all the electronic components
 * Working in small grounds 2-3 they go through the worksheets, and expand as required.
 
+## Worksheets
+
+Note: contains an error for digital inputs, which are represented as sensors, not variables.
+
+[ODF](https://github.com/fo-am/foam-kernow-nomadic-hacklab/blob/master/workshop/worksheet.odt)
+[PDF](https://github.com/fo-am/foam-kernow-nomadic-hacklab/blob/master/workshop/worksheet.pdf)
+      
 ## Material
 
 8 Boxes containing the following:
