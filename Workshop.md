@@ -7,6 +7,12 @@ Workshop materials and plans based on Raspberry Pi, Explorer Hat and Scratch (v1
 * Quick run through of all the electronic components
 * Working in small groups (2-3) go through the worksheets, and expand as required in different directions.
 
+Example outcomes:
+
+* Touch pressure musical instruments
+* Toy truck that lit LEDs when it tilted a sensor in the back
+* Lots of LED sequencing - using keyboard input from the Pi as well as switches
+
 ## Worksheets
 
 Note: contains an error for digital inputs, which are represented as sensors, not variables.
