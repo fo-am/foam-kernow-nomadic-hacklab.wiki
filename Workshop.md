@@ -5,7 +5,7 @@ Workshop materials and plans based on Raspberry Pi, Explorer Hat and Scratch (v1
 * Talk about foam and viruscraft exhibit demo
 * Building the Pi (we start with them in pieces to encourage that they can do it themselves after)
 * Quick run through of all the electronic components
-* Working in small grounds 2-3 they go through the worksheets, and expand as required.
+* Working in small groups (2-3) go through the worksheets, and expand as required in different directions.
 
 ## Worksheets
 
