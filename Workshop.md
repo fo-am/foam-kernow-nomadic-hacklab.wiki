@@ -7,7 +7,7 @@ Workshop materials and plans based on Raspberry Pi, Explorer Hat and Scratch (v1
 * Raspberry Pi V3b
 * Explorer Hat
 * 2 Power adaptors
-* sdcard (default installation, with i2c enabled in raspi-config)
+* SDcard (default installation, with i2c enabled in raspi-config)
 * Official Raspberry Pi Screen (in pimoroni case)
 * 20cm long screen cable
 * Keyboard 
@@ -16,18 +16,18 @@ Workshop materials and plans based on Raspberry Pi, Explorer Hat and Scratch (v1
 * Instructions with example scratch code and breadboard layouts.
 
 Component pack contains:
-* 2 reed switches
-* 2 magnets
-* 2 pcb buttons
-* 1 dc motor
-* 1 5v mini solenoid
+* 2 PCB buttons
+* 4 LEDs
+* 1 DC Motor
+* 1 5v Mini Solenoid
 * 10K resistor (for ADC pullup/down)
 * 100 Ohm resistor (for LED current limiting)
-* 4 LEDs
 * 1 10M Light dependant resistor
 * 1 Tilt switch
+* 2 Reed switches
+* 2 Magnets
 * 1 Resistive touch sensor
 * 1 photointerruptor sensor
-* 4 pin-pin jumper cables
-* Pack of 10 crocodile clips
+* 4 short pin-pin jumper cables
+* Pack of 10 crocodile cables
 
