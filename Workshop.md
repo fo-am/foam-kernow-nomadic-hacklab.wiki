@@ -1,17 +1,17 @@
 Workshop materials and plans based on Raspberry Pi, Explorer Hat and Scratch (v1).
 
+## Example outcomes:
+
+* Touch pressure musical instruments
+* Toy truck that lit LEDs when it tilted a sensor in the back
+* Lots of LED sequencing - using keyboard input from the Pi as well as switches
+
 ## Structure
 
 * Talk about foam and viruscraft exhibit demo
 * Building the Pi (we start with them in pieces to encourage that they can do it themselves after)
 * Quick run through of all the electronic components
 * Working in small groups (2-3) go through the worksheets, and expand as required in different directions.
-
-Example outcomes:
-
-* Touch pressure musical instruments
-* Toy truck that lit LEDs when it tilted a sensor in the back
-* Lots of LED sequencing - using keyboard input from the Pi as well as switches
 
 ## Worksheets
 
