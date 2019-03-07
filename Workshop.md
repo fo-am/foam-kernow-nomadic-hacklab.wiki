@@ -1,6 +1,6 @@
 Workshop materials and plans based on Raspberry Pi, Explorer Hat and Scratch (v1).
 
-## Example outcomes:
+Example outcomes:
 
 * Touch pressure musical instruments
 * Toy truck that lit LEDs when it tilted a sensor in the back
