@@ -8,7 +8,7 @@ Pros:
 * Quick to start
 * Great for prototyping ideas
 * No programming experience needed
-* No laptop needed
+* Self contained - no laptop needed
 
 Cons:
 * Scaling up is tricky
@@ -21,11 +21,11 @@ Pros:
 * Works with thousands of sensors/actuators
 * Great communities
 * Lots of examples to build on
-* Can get tiny ones
+* Can get tiny, wearable ones
 * Once programmed it just needs power
 
 Cons:
-* Programming has steep learning curve
+* Programming language has steep learning curve
 * Need a laptop
 
 ## Freeform circuits
@@ -36,8 +36,14 @@ Pros:
 * Zero programming
 
 Cons:
-* Physics
+* Learning physics
 * At a certain point, programming is simpler
 
 ## Circuit bending
 
+Pros:
+* Start with something that works and modify it - better way to learn for some people
+* Don't need to understand everything to get good results
+* Very cheap
+
+Cons:
