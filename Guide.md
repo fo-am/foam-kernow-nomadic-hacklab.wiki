@@ -19,6 +19,8 @@ Cons:
 
 ## Arduino
 
+![](https://raw.githubusercontent.com/fo-am/foam-kernow-nomadic-hacklab/master/guide/arduino.jpg)
+
 Pros:
 * Works with thousands of sensors/actuators
 * Great communities
@@ -32,6 +34,8 @@ Cons:
 
 ## Freeform circuits
 
+![](https://raw.githubusercontent.com/fo-am/foam-kernow-nomadic-hacklab/master/guide/bare.jpg)
+
 Pros:
 * Cheap
 * Very flexible/elegant
@@ -43,9 +47,13 @@ Cons:
 
 ## Circuit bending
 
+![](https://raw.githubusercontent.com/fo-am/foam-kernow-nomadic-hacklab/master/guide/bend.jpg)
+
 Pros:
 * Start with something that works and modify it - better way to learn for some people
 * Don't need to understand everything to get good results
 * Very cheap
 
 Cons:
+
+![](https://raw.githubusercontent.com/fo-am/foam-kernow-nomadic-hacklab/master/guide/instruments.jpg)
