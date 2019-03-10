@@ -2,6 +2,8 @@
 
 ## Raspberry Pi + Explorer Hat + Scratch
 
+![](https://raw.githubusercontent.com/fo-am/foam-kernow-nomadic-hacklab/master/guide/piexplorer.jpg)
+
 Raspberry Pi is an
 
 Pros:
