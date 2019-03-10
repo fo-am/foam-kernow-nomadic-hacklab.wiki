@@ -1,4 +1,4 @@
-# Dave's guide to technological jumping off points
+# Dave's guide to technological starting points
 
 ## Raspberry Pi + Explorer Hat + Scratch
 
