@@ -2,6 +2,8 @@
 
 ## Circuit bending
 
+[Circuit Bending]
+
 ![](https://raw.githubusercontent.com/fo-am/foam-kernow-nomadic-hacklab/master/guide/bend.jpg)
 
 Pros:
@@ -10,8 +12,10 @@ Pros:
 * Very cheap
 
 Cons:
+* 
 
 ![](https://raw.githubusercontent.com/fo-am/foam-kernow-nomadic-hacklab/master/guide/intruments.jpg)
+
 
 
 ## Freeform circuits
