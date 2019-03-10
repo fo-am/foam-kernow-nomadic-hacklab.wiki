@@ -56,4 +56,4 @@ Pros:
 
 Cons:
 
-![](https://raw.githubusercontent.com/fo-am/foam-kernow-nomadic-hacklab/master/guide/instruments.jpg)
+![](https://raw.githubusercontent.com/fo-am/foam-kernow-nomadic-hacklab/master/guide/intruments.jpg)
