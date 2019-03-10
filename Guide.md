@@ -2,7 +2,7 @@
 
 ## Circuit bending
 
-![Circuit Bending](#Circuit-Bending)
+[Circuit Bending](#Circuit-Bending)
 
 ![](https://raw.githubusercontent.com/fo-am/foam-kernow-nomadic-hacklab/master/guide/bend.jpg)
 
