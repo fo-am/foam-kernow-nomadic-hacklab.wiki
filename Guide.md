@@ -1,49 +1,17 @@
 # Dave's guide to technological starting points
 
-## Circuit bending
-
-[Circuit Bending](Circuit-Bending)
-
-![](https://raw.githubusercontent.com/fo-am/foam-kernow-nomadic-hacklab/master/guide/bend.jpg)
-
-Pros:
-* Start with something that works and modify it - better way to learn for some people
-* Don't need to understand everything to get good results
-* Very cheap
-
-Cons:
-* 
-
-![](https://raw.githubusercontent.com/fo-am/foam-kernow-nomadic-hacklab/master/guide/intruments.jpg)
-
-
-
-## Freeform circuits
-
-![](https://raw.githubusercontent.com/fo-am/foam-kernow-nomadic-hacklab/master/guide/bare.jpg)
-
-Pros:
-* Cheap
-* Very flexible/elegant
-* Zero programming
-
-Cons:
-* Learning physics
-* At a certain point, programming is simpler
-
-
+Only rule: No mains voltages
 
 ## Raspberry Pi + Explorer Hat + Scratch
 
 ![](https://raw.githubusercontent.com/fo-am/foam-kernow-nomadic-hacklab/master/guide/piexplorer.jpg)
-
-Raspberry Pi is an
 
 Pros:
 * Quick to start
 * Great for prototyping ideas
 * No programming experience needed
 * Self contained - no laptop needed
+* Complete OS (internet access etc etc)
 
 Cons:
 * Scaling up is tricky
@@ -56,8 +24,8 @@ Cons:
 
 Pros:
 * Works with thousands of sensors/actuators
-* Great communities
-* Lots of examples to build on
+* Only runs one program - your one, no OS
+* Great communities and lots of examples to build on
 * Can get tiny, wearable ones
 * Once programmed it just needs power
 
@@ -65,3 +33,34 @@ Cons:
 * Programming language has steep learning curve
 * Need a laptop
 
+## Freeform circuits
+
+![](https://raw.githubusercontent.com/fo-am/foam-kernow-nomadic-hacklab/master/guide/bare.jpg)
+
+Pros:
+* Zero programming
+* Very flexible/elegant
+* Cheap
+
+Cons:
+* Learning physics
+* At a certain point, programming is simpler
+
+## Circuit bending
+
+"Circuit bending is the creative, chance-based customization of the circuits within electronic devices such as low-voltage, battery-powered guitar effects, children's toys and digital synthesizers to create new musical or visual instruments and sound generators."
+
+See also [Circuit Bending](Circuit-Bending)
+
+![](https://raw.githubusercontent.com/fo-am/foam-kernow-nomadic-hacklab/master/guide/bend.jpg)
+
+Pros:
+* Start with something that works already and modify it - better way to learn for some people
+* Don't need to understand everything to get good results
+* Very cheap
+
+Cons:
+* Not starting from first principles
+* A bit restricted to what you can find
+
+![](https://raw.githubusercontent.com/fo-am/foam-kernow-nomadic-hacklab/master/guide/intruments.jpg)
