@@ -64,3 +64,7 @@ Cons:
 * A bit restricted to what you can find
 
 ![](https://raw.githubusercontent.com/fo-am/foam-kernow-nomadic-hacklab/master/guide/intruments.jpg)
+
+(Where to get stuff)[Resourcing]
+
+
