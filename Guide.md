@@ -65,6 +65,6 @@ Cons:
 
 ![](https://raw.githubusercontent.com/fo-am/foam-kernow-nomadic-hacklab/master/guide/intruments.jpg)
 
-(Where to get stuff)[Resourcing]
+[Where to get stuff](Resourcing)
 
 
