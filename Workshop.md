@@ -9,7 +9,10 @@ Example outcomes:
 
 ## Structure
 
-* Talk about foam and viruscraft exhibit demo
+* Set up viruscraft, penelopean robots, sonic kayak, arduino w nanopixels, pi with bend sensor-sound
+* Talk about foam and demo projects
+* Why + Technological starting points
+
 * Building the Pi (we start with them in pieces to encourage that they can do it themselves after)
 * Quick run through of all the electronic components
 * Working in small groups (2-3) go through the worksheets, and expand as required in different directions.
