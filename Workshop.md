@@ -16,8 +16,6 @@ Example outcomes:
 
 ## Worksheets
 
-Note: contains an error for digital inputs, which are represented as sensors, not variables.
-
 [ODF](https://github.com/fo-am/foam-kernow-nomadic-hacklab/blob/master/workshop/worksheet.odt)
 [PDF](https://github.com/fo-am/foam-kernow-nomadic-hacklab/blob/master/workshop/worksheet.pdf)
       
