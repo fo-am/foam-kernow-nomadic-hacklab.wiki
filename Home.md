@@ -1,4 +1,15 @@
-# Dave's guide to technological starting points
+# Intro
+
+[FoAM Kernow](http://fo.am/kernow)
+[Penelopean Robotics](https://www.youtube.com/watch?v=aGjgwKOA1V8)
+[Viruscraft](https://viruscraft.fo.am) [blog](https://fo.am/blog/2019/08/19/viruscraft-science-square-2019/)
+[Sonic Kayaks](https://fo.am/blog/2019/10/09/sonic-kayaks-after-summer-sonic-kayaking-access-lizard-adventure/)
+
+# Technological starting points
+
+* No need to be an expert
+* About literacy not production
+* Literacy of technology as life skill
 
 Only rule: No mains voltages
 
