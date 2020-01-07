@@ -9,9 +9,9 @@ Example outcomes:
 
 ## Structure
 
-* Set up viruscraft, penelopean robots, sonic kayak, arduino w nanopixels, pi with bend sensor-sound
-* Talk about foam and demo projects
-* Why + Technological starting points
+* Set up [viruscraft](https://fo.am/activities/viruscraft/), [penelopean robots](https://fo.am/blog/2019/05/23/woven-robot-swarm-weaves-algomech-little-help-their-friends/), [sonic kayak kit](https://fo.am/activities/kayaks/), arduino with nanopixels, pi with bend sensor-sound
+* Talk about foam kernow and demo projects
+* Why + technological starting points
 
 * Building the Pi (we start with them in pieces to encourage that they can do it themselves after)
 * Quick run through of all the electronic components
